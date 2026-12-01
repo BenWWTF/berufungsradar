@@ -27,7 +27,7 @@ zu 92 Tage liegen.
 Wichtig: der Lauf frischt die Anreicherung auf, er findet keine neuen Berufungen.
 Neue Jahrgänge brauchen einen eigenen Scrape- und Recherchedurchgang.
 
-Letzte automatische Pruefung: 2026-11-30 (Aktualisierung)
+Letzte automatische Pruefung: 2026-12-01 (Prueflauf)
 
 ## Datenstand (November 2026)
 
